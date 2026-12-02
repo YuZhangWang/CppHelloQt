@@ -30,7 +30,7 @@
 | 原始目录 | `C&C++/79HelloQt` |
 | 早期聚合仓库 | [`C-CPP-Demo`](https://github.com/YuZhangWang/C-CPP-Demo) |
 | 独立仓库 | [`CppHelloQt`](https://github.com/YuZhangWang/CppHelloQt) |
-| 配套博客 | [Qt 第一个桌面程序](https://yuzhang.wang/project-cpp-hello-qt/) |
+| 配套博客 | [Qt 第一个桌面程序](https://yuzhang.wang/205-cpp-hello-qt/) |
 
 ## 目录结构
 
@@ -121,7 +121,7 @@ int main(int ArgumentCount, char* ArgumentValues[])
 
 ## 相关文章
 
-- 博客文章：[Qt 第一个桌面程序](https://yuzhang.wang/project-cpp-hello-qt/)
+- 博客文章：[Qt 第一个桌面程序](https://yuzhang.wang/205-cpp-hello-qt/)
 - GitHub 仓库：[CppHelloQt](https://github.com/YuZhangWang/CppHelloQt)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
